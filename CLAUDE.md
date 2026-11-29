@@ -11,7 +11,7 @@
 ## お店の基本情報（わかっている範囲）
 - 店名：BAR まつたけ.｜Roppongi
 - 業態：六本木の会員制ラグジュアリーBAR。広いフロアと、ゆったり過ごせる個室カラオケ。2軒目・アフター・貸切に対応
-- Instagram：@mastutake_roppongi（予約・問い合わせはDM）
+- Instagram：@matsutake_roppongi（予約・問い合わせはDM）
 - Google ビジネスプロフィール：「まつたけ.」
 - 料金・営業時間・メニューなどは `brand/brand-guide.md` を見る。書かれていない情報は推測せず【要確認】として扱う
 
