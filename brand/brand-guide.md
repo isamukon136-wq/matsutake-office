@@ -6,7 +6,7 @@
 - 店名：BAR まつたけ.｜Roppongi
 - コンセプト：六本木の会員制ラグジュアリーBAR（どなたでもご来店可能）
 - 特徴：広いフロア、ゆったり過ごせる個室カラオケ、2軒目・アフター・貸切に対応
-- Instagram：@matsutake_roppongi
+- Instagram：@mastutake_roppongi
 - Googleビジネスプロフィール：まつたけ.
 - 予約方法：Instagram DM、電話 03-6455-4913（予約サイトはなし）
 - 住所：東京都港区六本木5-3-2 齋藤ビル B1

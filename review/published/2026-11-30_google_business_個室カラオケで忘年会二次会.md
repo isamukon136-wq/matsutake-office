@@ -1,5 +1,9 @@
 ---
-status: approved
+status: published
+published_at: 2026-11-30 01:05 (JST)
+post_id: accounts/105646780332248877412/locations/4083879397257471203/localPosts/2128185557666279559
+post_url: 直接URLなし（Googleマップの「まつたけ.」→「最新情報」で表示）
+photo: なし
 approved_at: 2026-11-30 01:03
 date: 2026-11-30
 time: 18:00
@@ -18,7 +22,7 @@ BAR まつたけ.は、六本木駅から徒歩3分のラグジュアリーBAR�
 
 貸切のご相談も承ります。料金は内容により異なりますので、お問い合わせください。
 
-ご予約・お問い合わせは、お電話 03-6455-4913、または Instagram（@matsutake_roppongi）のDMまで。
+ご予約・お問い合わせは、お電話 03-6455-4913、または Instagram（@mastutake_roppongi）のDMまで。
 
 東京都港区六本木5-3-2 齋藤ビル B1
 ※20歳未満の方はご入店いただけません。
