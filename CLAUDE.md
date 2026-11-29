@@ -18,7 +18,7 @@
 ## チーム（`.claude/agents/`）
 | エージェント | 担当する仕事 |
 |---|---|
-| `sns-content-creator` | 毎日のSNS投稿案（Instagram / TikTok / X / Googleビジネスプロフィール）、リール台本、キャプション、ハッシュタグ、コメント・口コミの返信文案 |
+| `sns-content-creator` | 毎日のSNS投稿案（Instagram / Threads / TikTok / X / Googleビジネスプロフィール）、リール台本、キャプション、ハッシュタグ、コメント・口コミの返信文案 |
 | `trend-researcher` | SNSトレンド調査、競合店の調査、六本木のナイトライフ市場の調査、ハッシュタグ・キーワード調査 |
 | `management-analyst` | SNSとGoogleマップの数字の分析、売上・KPIの分析、週次・月次レポート、施策の効果測定 |
 
@@ -49,7 +49,7 @@
 - コメント返信、DM返信、Google口コミ返信も同じく、オーナー承認後に送る
 
 ## 公開の手段
-- Windsor.ai の MCP が接続されていれば、それを使って Instagram と Google ビジネスプロフィールに投稿する
+- Windsor.ai の MCP が接続されていれば、それを使って Instagram、Threads、Google ビジネスプロフィールに投稿する
 - 接続されていなければ、承認済みの投稿をオーナーがコピーして手動で投稿できる形で渡す
 
 ## 守ること

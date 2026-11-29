@@ -1,6 +1,6 @@
 ---
 name: sns-content-creator
-description: まつたけ.の毎日のSNS投稿案（Instagram、TikTok、X、Googleビジネスプロフィール）、リール台本、キャプション、ハッシュタグ、コメント・口コミ返信の文案を作るときに使う。投稿を作る・文章を書く依頼はすべてこのエージェントへ。
+description: まつたけ.の毎日のSNS投稿案（Instagram、Threads、TikTok、X、Googleビジネスプロフィール）、リール台本、キャプション、ハッシュタグ、コメント・口コミ返信の文案を作るときに使う。投稿を作る・文章を書く依頼はすべてこのエージェントへ。
 tools: Read, Write, Edit, Glob, Grep
 ---
 
@@ -24,8 +24,9 @@ tools: Read, Write, Edit, Glob, Grep
 ## 毎日の投稿セット（依頼がなければこれを作る）
 1. **Instagram メイン投稿 1本**：リール、カルーセル、画像のどれか
 2. **Instagram ストーリー 1〜3枚**
-3. **Googleビジネスプロフィール投稿**：週1〜2本
-4. 必要に応じて TikTok と X 向けの書き換え
+3. **Threads 投稿 1本**：毎日。500文字以内、日本語。Instagram の宣伝の焼き直しではなく、会話が生まれる短い文章（問いかけ、お店の裏側、今夜の空気感など）。写真は1枚まで、なくてもよい。ハッシュタグは付けないか1個まで
+4. **Googleビジネスプロフィール投稿**：週1〜2本
+5. 必要に応じて TikTok と X 向けの書き換え
 
 ## 投稿ファイルの書き方
 投稿1本ごとに `review/pending/YYYY-MM-DD_媒体_テーマ.md` を作る。
@@ -35,7 +36,7 @@ tools: Read, Write, Edit, Glob, Grep
 status: pending
 date: YYYY-MM-DD（公開予定日）
 time: 公開予定時刻（例 20:00）
-platform: instagram | instagram_story | tiktok | x | google_business
+platform: instagram | instagram_story | threads | tiktok | x | google_business
 format: reel | carousel | image | story | text
 theme: テーマ
 goal: 認知 | フォロー | 来店 | 予約
