@@ -8,4 +8,4 @@
 | 2026-12-02 | room-a/room-a-photo-1.jpg（やわらかな灯りの個室・撮り直しまでのつなぎ） | INTERIOR | accounts/105646780332248877412/locations/4083879397257471203/media/CIABIhAKYs1c1j1WToCqkXMLQt4g |
 
 - オーナー承認：2026-12-02「追加OK」
-- カバー写真は未設定（オーナー確認待ち）
+- 2026-12-02 カバー写真に hall/hall-photo-1.jpg を設定（オーナー承認「全部やろう」）。media_id: accounts/105646780332248877412/locations/4083879397257471203/media/CIABIhC7Z_U_qdPiT_boSTaJclvq
