@@ -31,9 +31,11 @@ nav a:hover{color:var(--ink)}
 @media (max-width:720px){nav a{display:none}}
 
 /* hero */
-.hero{position:relative;height:100svh;min-height:560px;overflow:hidden}
-.hero img{position:absolute;inset:0;filter:brightness(.55)}
-.hero-inner{position:relative;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding:0 24px 12vh;max-width:1100px;margin:0 auto}
+.hero{padding:96px 24px 72px!important}
+.hero-grid{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:minmax(0,440px) 1fr;gap:56px;align-items:center}
+.hero-ph{aspect-ratio:3/4;overflow:hidden}
+.hero-inner{display:flex;flex-direction:column}
+@media (max-width:820px){.hero{padding:72px 16px 56px!important}.hero-grid{grid-template-columns:1fr;gap:28px}.hero-ph{order:-1}}
 .eyebrow{font-family:var(--latin);color:var(--gold);letter-spacing:.3em;font-size:14px;text-transform:uppercase}
 .hero h1{font-weight:400;font-size:clamp(30px,5.4vw,58px);line-height:1.45;margin:14px 0 18px}
 .hero p{color:var(--mute);font-size:15px;max-width:34em}
@@ -100,8 +102,9 @@ footer .age{color:var(--ink);font-size:13px;margin-bottom:10px}
 </header>
 
 <main id="top">
-  <section class="hero" style="padding:0">
-    <img src="img/hero.jpg" alt="一面のグリーンウォールが広がる、まつたけ.のホール">
+  <section class="hero">
+   <div class="hero-grid">
+    <div class="hero-ph"><img src="img/hero.jpg" alt="グリーンウォールと青く光る水の壁のある、まつたけ.のホール"></div>
     <div class="hero-inner">
       <div class="eyebrow">Luxury Bar &amp; Private Karaoke — Roppongi</div>
       <h1 lang="ja">六本木の地下で、<br>夜の続きを</h1>
@@ -113,6 +116,7 @@ footer .age{color:var(--ink);font-size:13px;margin-bottom:10px}
         <a class="btn" href="#spaces"><span lang="ja">店内を見る</span><span lang="en">See the spaces</span></a>
       </div>
     </div>
+   </div>
   </section>
 
   <section id="concept">
