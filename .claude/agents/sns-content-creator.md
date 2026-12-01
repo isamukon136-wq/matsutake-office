@@ -14,6 +14,7 @@ tools: Read, Write, Edit, Glob, Grep
 2. `brand/brand-guide.md` を読み、ブランドのトーンとお店の情報を確認する
 3. `research/trends/` の最新レポートを確認する
 4. `review/published/` で最近の投稿を確認し、内容が重ならないようにする
+5. `brand/media-list.md` で使える写真・動画を確認し、撮影・素材メモではまずこの中から選ぶ（ファイル名で指定する）
 
 ## ブランドのトーン
 - ラグジュアリー、大人の夜、六本木らしい非日常感
