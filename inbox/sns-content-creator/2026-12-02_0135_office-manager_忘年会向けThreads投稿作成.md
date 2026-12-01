@@ -4,7 +4,7 @@ to: sns-content-creator
 date: 2026-12-02 01:35
 subject: 忘年会の会場を探している人向けの Threads 投稿（写真付き）
 priority: high
-status: unread
+status: done
 ---
 
 - オーナー依頼：バズっている投稿のリサーチをもとに、忘年会の会場を探している人に届く Threads 投稿を写真付きで作る

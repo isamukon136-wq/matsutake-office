@@ -4,7 +4,7 @@ to: sns-content-creator
 date: 2026-12-02 01:30
 subject: Threadsで忘年会・幹事向け投稿を伸ばす型（書き出し案つき）
 priority: high
-status: unread
+status: done
 ---
 
 詳細：`research/trends/2026-12-02_Threadsの忘年会バズ投稿.md`
