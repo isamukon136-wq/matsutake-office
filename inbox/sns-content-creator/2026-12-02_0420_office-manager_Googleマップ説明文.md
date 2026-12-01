@@ -4,7 +4,7 @@ to: sns-content-creator
 date: 2026-12-02 04:20
 subject: Googleビジネスプロフィールの「お店の説明文」案
 priority: high
-status: unread
+status: done
 ---
 
 - 今の説明文は「六本木BAR まつたけ.」だけ。検索に出やすく、来店したくなる説明文に書き直す案を作る
