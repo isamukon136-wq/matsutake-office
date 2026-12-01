@@ -9,3 +9,8 @@
 
 - オーナー承認：2026-12-02「追加OK」
 - 2026-12-02 カバー写真に hall/hall-photo-1.jpg を設定（オーナー承認「全部やろう」）。media_id: accounts/105646780332248877412/locations/4083879397257471203/media/CIABIhC7Z_U_qdPiT_boSTaJclvq
+
+## プロフィールの変更
+- 2026-12-02 説明文をメイン案（438字）に変更（オーナー承認）。原稿：review/published/2026-12-02_google_business_説明文.md
+- 2026-12-02 カテゴリ：メイン「カラオケバー（gcid:karaoke_bar）」、追加「バー（gcid:bar）」「ラウンジ（gcid:lounge）」「カクテルバー（gcid:cocktail_bar）」（オーナー承認）
+- 2026-12-02 ウェブサイト：https://matsutake-roppongi.com/

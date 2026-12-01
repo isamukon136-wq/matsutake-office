@@ -1,5 +1,6 @@
 ---
-status: pending
+status: published
+published_at: 2026-12-02 03:37（Googleビジネスプロフィールの説明文に反映。メイン案438字）
 date: 2026-12-02（オーナー承認後に差し替え）
 time: 指定なし（プロフィール編集で反映）
 platform: google_business
