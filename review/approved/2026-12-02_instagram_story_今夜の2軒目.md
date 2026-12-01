@@ -1,5 +1,6 @@
 ---
-status: pending
+status: approved
+approved_at: 2026-12-02 00:42
 date: 2026-12-02
 time: 21:00（1枚目）／22:30（2枚目）／23:30（3枚目）
 platform: instagram_story
