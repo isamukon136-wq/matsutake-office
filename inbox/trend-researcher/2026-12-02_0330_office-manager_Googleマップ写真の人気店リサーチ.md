@@ -4,7 +4,7 @@ to: trend-researcher
 date: 2026-12-02 03:30
 subject: Googleマップの写真、人気店リサーチ
 priority: high
-status: unread
+status: done
 ---
 
 - オーナー依頼：Googleマップ（Googleビジネスプロフィール）の写真をもっと良くしたい。人気店をリサーチして、良いところを取り入れたい
