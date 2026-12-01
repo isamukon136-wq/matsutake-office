@@ -22,6 +22,7 @@
 ## 個室B
 | ファイル | 種類 | 内容 | 投稿用URL |
 |---|---|---|---|
+| room-b/room-b-photo-1.jpg | 写真（縦） | 個室B：青く光る水の壁、熱帯魚のモニター、赤い木目の飾り棚、ソファとテーブル。**オーナーが選んだ個室Bの代表写真** | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/room-b/room-b-photo-1.jpg |
 | room-b/room-b-video-1.mp4 | 動画（縦 1080×1920、約10秒） | 木の壁 → 鏡張りの壁とライン照明 → 白いL字ソファとテーブル → 赤い木目の飾り棚 → 青く光る水の壁（バブルウォール）。最初の約1.5秒は暗い木の壁 | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/room-b/room-b-video-1.mp4 |
 | room-b/room-b-video-2.mp4 | 動画（縦 1080×1920、約11.5秒） | 青く光る水の壁のアップ → 熱帯魚の映るモニター → 赤い飾り棚とソファ → 鏡張りの壁とライン照明 | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/room-b/room-b-video-2.mp4 |
 | room-b/room-b-video-3a.mp4 | 動画（縦 1080×1920、約2秒） | 鏡張りの壁とライン照明、長いソファ（短いカット） | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/room-b/room-b-video-3a.mp4 |
@@ -36,7 +37,7 @@
 ## ホール
 | ファイル | 種類 | 内容 | 投稿用URL |
 |---|---|---|---|
-| hall/hall-photo-1.jpg | 写真（縦 1932×2576） | ホール全景。緑の壁（グリーンウォール）、青く光る水の壁、青い照明のソファと椅子、テーブル | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/hall/hall-photo-1.jpg |
+| hall/hall-photo-1.jpg | 写真（縦 1932×2576） | ホール全景（**オーナーが選んだホールの代表写真**）。緑の壁（グリーンウォール）、青く光る水の壁、青い照明のソファと椅子、テーブル | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/hall/hall-photo-1.jpg |
 | hall/hall-photo-2.jpg | 写真（縦 1932×2576） | ホールのソファ席とグリーンウォール。手前がガラス越しでややぼけている | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/hall/hall-photo-2.jpg |
 | hall/hall-photo-3.jpg | 写真（縦 1932×2576） | マイク4本とカラオケ端末、背景にグリーンウォール（JOYSOUND のロゴあり） | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/hall/hall-photo-3.jpg |
 | hall/hall-video-02.mp4 | 動画（縦、約11秒） | 入口の通路 → ホールが開けてグリーンウォールが見える（入店の流れ） | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/hall/hall-video-02.mp4 |
