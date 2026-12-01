@@ -4,7 +4,7 @@ to: sns-content-creator
 date: 2026-12-02 01:50
 subject: 忘年会向け Threads 投稿を「個室版」「ホール版」の2本に
 priority: high
-status: unread
+status: done
 ---
 
 - オーナー指示：「個室がある店」を売りにした投稿と、「ホール」を売りにした投稿の2本を考える
