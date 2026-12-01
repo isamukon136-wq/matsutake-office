@@ -49,4 +49,6 @@
 | hall/hall-video-11.mp4 | 動画（縦、約4.5秒） | グリーンウォール前のソファと椅子の並ぶテーブル席 | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/hall/hall-video-11.mp4 |
 
 ## 入口の扉
-（まだなし）
+| ファイル | 種類 | 内容 | 投稿用URL |
+|---|---|---|---|
+| entrance/entrance-video-1.mp4 | 動画（縦 1080×1920、約5秒） | 入口の看板「BAR まつたけ.」（金色のプレート）のアップ → 木目の扉へ横に流れる。リールの最初か最後のカットに向いている | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/entrance/entrance-video-1.mp4 |
