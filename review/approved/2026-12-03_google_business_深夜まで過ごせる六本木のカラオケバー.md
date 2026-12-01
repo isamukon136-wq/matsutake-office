@@ -1,5 +1,6 @@
 ---
-status: pending
+status: approved
+approved_at: 2026-12-02 00:55
 date: 2026-12-03
 time: 18:00
 platform: google_business
