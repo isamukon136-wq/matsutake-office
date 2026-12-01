@@ -31,9 +31,11 @@ nav a:hover{color:var(--ink)}
 @media (max-width:720px){nav a{display:none}}
 
 /* hero */
-.hero{position:relative;height:100svh;min-height:560px;overflow:hidden}
-.hero img{position:absolute;inset:0;filter:brightness(.55)}
-.hero-inner{position:relative;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding:0 24px 12vh;max-width:1100px;margin:0 auto}
+.hero{padding:96px 24px 72px!important}
+.hero-grid{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:minmax(0,440px) 1fr;gap:56px;align-items:center}
+.hero-ph{aspect-ratio:3/4;overflow:hidden}
+.hero-inner{display:flex;flex-direction:column}
+@media (max-width:820px){.hero{padding:72px 16px 56px!important}.hero-grid{grid-template-columns:1fr;gap:28px}.hero-ph{order:-1}}
 .eyebrow{font-family:var(--latin);color:var(--gold);letter-spacing:.3em;font-size:14px;text-transform:uppercase}
 .hero h1{font-weight:400;font-size:clamp(30px,5.4vw,58px);line-height:1.45;margin:14px 0 18px}
 .hero p{color:var(--mute);font-size:15px;max-width:34em}
@@ -50,7 +52,7 @@ section{padding:110px 24px}
 .sec-title span{font-family:var(--latin);color:var(--gold);letter-spacing:.25em;font-size:13px;text-transform:uppercase}
 .lead{font-size:clamp(16px,2vw,19px);max-width:36em}
 .concept{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
-.concept .ph{aspect-ratio:4/5;overflow:hidden}
+.concept .ph{aspect-ratio:3/4;overflow:hidden;max-width:420px;justify-self:center;width:100%}
 .concept p+p{margin-top:1.2em;color:var(--mute)}
 @media (max-width:820px){.concept{grid-template-columns:1fr}}
 
@@ -60,10 +62,10 @@ section{padding:110px 24px}
 .space h3{font-weight:400;font-size:20px;display:flex;justify-content:space-between;align-items:baseline}
 .space h3 small{font-family:var(--latin);color:var(--gold);font-size:13px;letter-spacing:.2em}
 .space p{color:var(--mute);font-size:14px;margin-top:8px}
-@media (max-width:820px){.spaces{grid-template-columns:1fr}.space .ph{aspect-ratio:4/3}}
+@media (max-width:820px){.spaces{grid-template-columns:1fr;gap:48px}}
 
 .karaoke{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
-.karaoke .ph{aspect-ratio:1/1;overflow:hidden}
+.karaoke .ph{aspect-ratio:3/4;overflow:hidden;max-width:420px;width:100%;justify-self:center}
 @media (max-width:820px){.karaoke{grid-template-columns:1fr}}
 
 table{width:100%;border-collapse:collapse;font-size:15px}
@@ -100,8 +102,9 @@ footer .age{color:var(--ink);font-size:13px;margin-bottom:10px}
 </header>
 
 <main id="top">
-  <section class="hero" style="padding:0">
-    <img src="img/hero.jpg" alt="一面のグリーンウォールが広がる、まつたけ.のホール">
+  <section class="hero">
+   <div class="hero-grid">
+    <div class="hero-ph"><img src="img/hero.jpg" alt="グリーンウォールと青く光る水の壁のある、まつたけ.のホール"></div>
     <div class="hero-inner">
       <div class="eyebrow">Luxury Bar &amp; Private Karaoke — Roppongi</div>
       <h1 lang="ja">六本木の地下で、<br>夜の続きを</h1>
@@ -113,6 +116,7 @@ footer .age{color:var(--ink);font-size:13px;margin-bottom:10px}
         <a class="btn" href="#spaces"><span lang="ja">店内を見る</span><span lang="en">See the spaces</span></a>
       </div>
     </div>
+   </div>
   </section>
 
   <section id="concept">
