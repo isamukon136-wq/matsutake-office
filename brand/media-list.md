@@ -13,7 +13,16 @@
 | room-a/room-a-video-1.mp4 | 動画（縦 1080×1920、約6秒） | 青い照明の個室A。L字の白いソファ、黒いクッション、縦格子の壁をゆっくり横に映す | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/room-a/room-a-video-1.mp4 |
 
 ## 個室B
-（まだなし）
+| ファイル | 種類 | 内容 | 投稿用URL |
+|---|---|---|---|
+| room-b/room-b-video-1.mp4 | 動画（縦 1080×1920、約10秒） | 木の壁 → 鏡張りの壁とライン照明 → 白いL字ソファとテーブル → 赤い木目の飾り棚 → 青く光る水の壁（バブルウォール）。最初の約1.5秒は暗い木の壁 | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/room-b/room-b-video-1.mp4 |
+| room-b/room-b-video-2.mp4 | 動画（縦 1080×1920、約11.5秒） | 青く光る水の壁のアップ → 熱帯魚の映るモニター → 赤い飾り棚とソファ → 鏡張りの壁とライン照明 | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/room-b/room-b-video-2.mp4 |
+| room-b/room-b-video-3a.mp4 | 動画（縦 1080×1920、約2秒） | 鏡張りの壁とライン照明、長いソファ（短いカット） | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/room-b/room-b-video-3a.mp4 |
+| room-b/room-b-video-3b.mp4 | 動画（縦 1080×1920、約3秒） | 木の扉 → 青く光る水の壁と白いベンチ | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/room-b/room-b-video-3b.mp4 |
+| room-b/room-b-video-4a.mp4 | 動画（縦 1080×1920、約2秒） | 鏡張りの壁とライン照明、長いソファ（短いカット） | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/room-b/room-b-video-4a.mp4 |
+| room-b/room-b-video-4b.mp4 | 動画（縦 1080×1920、約4.5秒） | 木の扉 → 青く光る水の壁と白いベンチ（水の壁がよく映っている） | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/room-b/room-b-video-4b.mp4 |
+
+※ 3a/3b、4a/4b は元の動画の途中で鏡に撮影者が映っていたため、その部分を切り取って前後に分けたもの
 
 ## フロア・カウンター
 （まだなし）
