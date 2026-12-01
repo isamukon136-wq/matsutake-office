@@ -14,3 +14,4 @@
 - 2026-12-02 説明文をメイン案（438字）に変更（オーナー承認）。原稿：review/published/2026-12-02_google_business_説明文.md
 - 2026-12-02 カテゴリ：メイン「カラオケバー（gcid:karaoke_bar）」、追加「バー（gcid:bar）」「ラウンジ（gcid:lounge）」「カクテルバー（gcid:cocktail_bar）」（オーナー承認）
 - 2026-12-02 ウェブサイト：https://matsutake-roppongi.com/
+- 2026-12-02 ロゴ：brand/logo-square.jpg を LOGO に設定

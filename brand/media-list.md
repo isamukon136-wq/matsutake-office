@@ -6,6 +6,12 @@
 - オーナーはチャットで素材を送る → オフィスマネージャーが撮影情報（位置情報など）を消して保存し、この表に追記する
 - お客様の顔、スタッフ専用の場所、書類などが写った素材は保存しない
 
+## ロゴ
+| ファイル | 種類 | 内容 | 投稿用URL |
+|---|---|---|---|
+| brand/logo-square.jpg | 画像（正方形 1080×1080） | 赤い手書き文字「まつたけ。」（「。」がまつたけのイラスト）。白背景。Googleマップのロゴに設定済み | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/brand/logo-square.jpg |
+| brand/logo-wide.png | 画像（横長） | 同じロゴの横長版。ホームページや投稿の文字入れ用 | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/brand/logo-wide.png |
+
 ## 完成リール（編集・テロップ入り）
 そのまま投稿できる完成品。素材として切り貼りしない。
 
