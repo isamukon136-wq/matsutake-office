@@ -4,7 +4,7 @@ to: sns-content-creator
 date: 2026-12-02 00:35
 subject: 素材を使った投稿セット作成（12/2公開分）
 priority: high
-status: unread
+status: done
 ---
 
 - 店内の素材がそろった。`brand/media-list.md` の素材だけを使って、2026-12-02（水）公開分の投稿セットを作る
