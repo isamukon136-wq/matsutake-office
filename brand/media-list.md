@@ -11,7 +11,7 @@
 
 | ファイル | 種類 | 内容 | 投稿用URL |
 |---|---|---|---|
-| reels/reel-01-hall-pr.mp4 | 動画（縦、約19秒） | テロップ入りの完成リール：入口の看板「BAR まつたけ.」→ ホール全景 →「ラグジュアリーな広々フロア」「アフター・団体利用にもおすすめ」「空席確認・ご予約はDMへ」。※テロップが「六本木駅から徒歩2分」 | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/reels/reel-01-hall-pr.mp4 |
+| reels/reel-01-hall-pr.mp4 | 動画（縦、約19秒） | テロップ入りの完成リール：入口の看板「BAR まつたけ.」→ ホール全景 →「ラグジュアリーな広々フロア」「アフター・団体利用にもおすすめ」「空席確認・ご予約はDMへ」。※テロップが「六本木駅から徒歩2分」となっているが、**正しくは徒歩3分**。このまま投稿しない（テロップの修正が必要） | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/reels/reel-01-hall-pr.mp4 |
 
 ## 個室A
 | ファイル | 種類 | 内容 | 投稿用URL |
@@ -28,6 +28,8 @@
 | room-b/room-b-video-3b.mp4 | 動画（縦 1080×1920、約3秒） | 木の扉 → 青く光る水の壁と白いベンチ | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/room-b/room-b-video-3b.mp4 |
 | room-b/room-b-video-4a.mp4 | 動画（縦 1080×1920、約2秒） | 鏡張りの壁とライン照明、長いソファ（短いカット） | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/room-b/room-b-video-4a.mp4 |
 | room-b/room-b-video-4b.mp4 | 動画（縦 1080×1920、約4.5秒） | 木の扉 → 青く光る水の壁と白いベンチ（水の壁がよく映っている） | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/room-b/room-b-video-4b.mp4 |
+| room-b/room-b-video-5.mp4 | 動画（縦、約5秒） | 鏡張りの壁とライン照明、ソファ、モニター | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/room-b/room-b-video-5.mp4 |
+| room-b/room-b-video-6.mp4 | 動画（縦、約2秒） | 鏡越しに赤い木目の飾り棚とソファ | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/room-b/room-b-video-6.mp4 |
 
 ※ 3a/3b、4a/4b は元の動画の途中で鏡に撮影者が映っていたため、その部分を切り取って前後に分けたもの
 
@@ -40,12 +42,10 @@
 | hall/hall-video-02.mp4 | 動画（縦、約11秒） | 入口の通路 → ホールが開けてグリーンウォールが見える（入店の流れ） | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/hall/hall-video-02.mp4 |
 | hall/hall-video-03.mp4 | 動画（縦、約5.5秒） | 入口の通路 → グリーンウォールとソファ席 | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/hall/hall-video-03.mp4 |
 | hall/hall-video-04.mp4 | 動画（縦、約12秒） | ホールのソファ席 → グリーンウォール全体 → 椅子の並ぶテーブル席 → 青く光る水の壁 | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/hall/hall-video-04.mp4 |
-| hall/hall-video-05.mp4 | 動画（縦、約5秒） | 鏡張りの壁とライン照明、ソファ、モニター（個室Bの可能性あり・要確認） | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/hall/hall-video-05.mp4 |
 | hall/hall-video-06.mp4 | 動画（縦、約13秒） | グリーンウォール前のソファ → 椅子とテーブル → 水の壁とモニター → ホール奥 | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/hall/hall-video-06.mp4 |
 | hall/hall-video-07.mp4 | 動画（縦、約6.5秒） | カラオケ端末 → 仕切り → 青く光る水の壁とモニター | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/hall/hall-video-07.mp4 |
 | hall/hall-video-08.mp4 | 動画（縦、約3.5秒） | グリーンウォールのアップ（青いモニターの映り込み） | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/hall/hall-video-08.mp4 |
 | hall/hall-video-09.mp4 | 動画（縦、約2秒） | マイク4本とカラオケ端末、背景にグリーンウォール | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/hall/hall-video-09.mp4 |
-| hall/hall-video-10.mp4 | 動画（縦、約2秒） | 鏡越しに赤い木目の飾り棚とソファ（個室Bの可能性あり・要確認） | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/hall/hall-video-10.mp4 |
 | hall/hall-video-11.mp4 | 動画（縦、約4.5秒） | グリーンウォール前のソファと椅子の並ぶテーブル席 | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/hall/hall-video-11.mp4 |
 
 ## 入口の扉
