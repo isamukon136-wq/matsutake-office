@@ -4,7 +4,7 @@ to: trend-researcher
 date: 2026-12-02 01:05
 subject: Threadsで伸びている忘年会・会場探し系の投稿の調査
 priority: high
-status: unread
+status: done
 ---
 
 - オーナー依頼：Threads でバズっている投稿をリサーチして、忘年会の会場を探している人に届く Threads 投稿（写真付き）を作りたい
