@@ -15,3 +15,4 @@
 - 2026-12-02 カテゴリ：メイン「カラオケバー（gcid:karaoke_bar）」、追加「バー（gcid:bar）」「ラウンジ（gcid:lounge）」「カクテルバー（gcid:cocktail_bar）」（オーナー承認）
 - 2026-12-02 ウェブサイト：https://matsutake-roppongi.com/
 - 2026-12-02 ロゴ：brand/logo-square.jpg を LOGO に設定
+- 2026-12-02 ソーシャルプロフィール：Instagram https://www.instagram.com/mastutake_roppongi/ を追加（attributes/url_instagram、オーナー承認）。ウェブサイトはそのまま
