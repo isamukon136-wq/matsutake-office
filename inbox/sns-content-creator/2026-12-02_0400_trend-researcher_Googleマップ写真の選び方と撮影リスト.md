@@ -4,7 +4,7 @@ to: sns-content-creator
 date: 2026-12-02 04:00
 subject: Googleマップ写真の選び方と撮影リスト
 priority: normal
-status: unread
+status: done
 ---
 
 - 詳細：research/trends/2026-12-02_Googleマップ写真の人気店リサーチ.md
