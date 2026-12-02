@@ -1,5 +1,8 @@
 ---
-status: approved
+status: published
+published_at: 2026-12-02 20:05 (JST)
+media_id: 17926971684224479
+post_url: Instagram アプリの @mastutake_roppongi のリールで確認（APIから直接URLは返らず）
 approved_at: 2026-12-02 00:42
 date: 2026-12-02
 time: 20:00
