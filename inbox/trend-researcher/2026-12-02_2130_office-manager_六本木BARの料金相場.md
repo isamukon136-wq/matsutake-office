@@ -4,7 +4,7 @@ to: trend-researcher
 date: 2026-12-02 21:30
 subject: 六本木のバー（ラウンジ・カラオケバー）の料金相場
 priority: high
-status: unread
+status: done
 ---
 
 - オーナー：団体・貸切プランの料金を決めたいが、六本木のBARの相場を知りたい。「決めた額より実際は多く取れることが多く、固定の料金を決めるのを躊躇している」
