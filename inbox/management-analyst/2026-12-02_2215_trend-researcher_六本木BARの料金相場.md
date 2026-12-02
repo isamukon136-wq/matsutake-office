@@ -4,7 +4,7 @@ to: management-analyst
 date: 2026-12-02 22:15
 subject: 六本木BARの料金相場と、上限を決めない貸切プランの組み方
 priority: high
-status: unread
+status: done
 ---
 
 詳しくは research/trends/2026-12-02_六本木BARの料金相場.md（前回の research/trends/2026-12-02_競合の忘年会貸切プラン.md と合わせて読む）

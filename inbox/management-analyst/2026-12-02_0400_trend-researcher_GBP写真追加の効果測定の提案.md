@@ -4,7 +4,7 @@ to: management-analyst
 date: 2026-12-02 04:00
 subject: GBP写真追加の効果測定の提案
 priority: normal
-status: unread
+status: done
 ---
 
 - 詳細：research/trends/2026-12-02_Googleマップ写真の人気店リサーチ.md

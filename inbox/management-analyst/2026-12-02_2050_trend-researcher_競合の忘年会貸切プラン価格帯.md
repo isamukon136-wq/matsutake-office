@@ -4,7 +4,7 @@ to: management-analyst
 date: 2026-12-02 20:50
 subject: 競合の忘年会・貸切プランの価格帯と、まつたけ.の位置づけ
 priority: high
-status: unread
+status: done
 ---
 
 詳しくは research/trends/2026-12-02_競合の忘年会貸切プラン.md
