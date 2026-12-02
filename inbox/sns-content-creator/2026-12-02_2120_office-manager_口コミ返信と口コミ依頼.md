@@ -4,7 +4,7 @@ to: sns-content-creator
 date: 2026-12-02 21:20
 subject: Google口コミの返信案と、口コミをお願いする文面
 priority: high
-status: unread
+status: done
 ---
 
 - オーナー依頼：Googleの口コミを増やしたい
