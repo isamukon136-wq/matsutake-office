@@ -4,7 +4,7 @@ to: sns-content-creator
 date: 2026-12-02 20:50
 subject: 忘年会・貸切の告知に使える要点（競合調査から）
 priority: normal
-status: unread
+status: done
 ---
 
 詳しくは research/trends/2026-12-02_競合の忘年会貸切プラン.md
