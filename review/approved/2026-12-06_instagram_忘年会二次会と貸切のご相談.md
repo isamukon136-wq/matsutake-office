@@ -1,5 +1,6 @@
 ---
-status: pending
+status: approved
+approved_at: 2026-12-02 20:26
 date: 2026-12-06
 time: 20:00
 platform: instagram

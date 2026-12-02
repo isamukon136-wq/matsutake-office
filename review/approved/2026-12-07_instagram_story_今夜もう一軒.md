@@ -1,5 +1,6 @@
 ---
-status: pending
+status: approved
+approved_at: 2026-12-02 20:26
 date: 2026-12-07
 time: 18:00（2枚とも同時に公開）
 platform: instagram_story
