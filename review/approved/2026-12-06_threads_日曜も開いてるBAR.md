@@ -1,5 +1,6 @@
 ---
-status: pending
+status: approved
+approved_at: 2026-12-06 03:42（案1を承認）
 date: 2026-12-06
 time: 19:00
 platform: threads
@@ -100,3 +101,22 @@ BARって、正直なところアリですか？
 - 表示数、プロフィールアクセス数、DM数
 - いいね数、再投稿数
 - 日曜の来店数の変化（management-analyst が比較）
+
+## 承認された本文（案1・公開用）
+```
+六本木で日曜日も開いてるラグジュアリーBAR、
+正直なところ、需要ありますか？
+
+まつたけ.は定休日なしで、日曜も
+21時〜翌5時まで開いています。
+
+週末の終わりに、ゆっくり過ごせる場所を
+探している方がいるのか、知りたくて。
+
+日曜の夜、どんなふうに過ごしたいですか？
+
+空き確認はInstagramのDMへ。
+
+#日曜の夜
+```
+写真：https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/hall/hall-still-entrance-to-hall.jpg
