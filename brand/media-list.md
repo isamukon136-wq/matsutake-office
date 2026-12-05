@@ -46,6 +46,7 @@
 | hall/hall-photo-1.jpg | 写真（縦 1932×2576） | ホール全景（**オーナーが選んだホールの代表写真**）。緑の壁（グリーンウォール）、青く光る水の壁、青い照明のソファと椅子、テーブル | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/hall/hall-photo-1.jpg |
 | hall/hall-photo-2.jpg | 写真（縦 1932×2576） | ホールのソファ席とグリーンウォール。手前がガラス越しでややぼけている | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/hall/hall-photo-2.jpg |
 | hall/hall-photo-3.jpg | 写真（縦 1932×2576） | マイク4本とカラオケ端末、背景にグリーンウォール（JOYSOUND のロゴあり） | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/hall/hall-photo-3.jpg |
+| hall/hall-still-entrance-to-hall.jpg | 写真（縦 1080×1920、hall-video-02 の8秒の静止画） | 通路からホールが開ける場面。グリーンウォールと椅子の並ぶテーブル席 | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/hall/hall-still-entrance-to-hall.jpg |
 | hall/hall-video-02.mp4 | 動画（縦、約11秒） | 入口の通路 → ホールが開けてグリーンウォールが見える（入店の流れ） | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/hall/hall-video-02.mp4 |
 | hall/hall-video-03.mp4 | 動画（縦、約5.5秒） | 入口の通路 → グリーンウォールとソファ席 | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/hall/hall-video-03.mp4 |
 | hall/hall-video-04.mp4 | 動画（縦、約12秒） | ホールのソファ席 → グリーンウォール全体 → 椅子の並ぶテーブル席 → 青く光る水の壁 | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/hall/hall-video-04.mp4 |
