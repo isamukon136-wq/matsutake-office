@@ -1,5 +1,5 @@
 ---
-status: approved
+status: published
 approved_at: 2026-12-06 03:42（案1を承認）
 date: 2026-12-06
 time: 19:00
@@ -120,3 +120,10 @@ BARって、正直なところアリですか？
 #日曜の夜
 ```
 写真：https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/hall/hall-still-entrance-to-hall.jpg
+
+## 公開記録
+- status: published
+- 公開日時: 2026-12-06 19:00 JST
+- Threads media id: 18057243479816380
+- 公開した本文: 上の「承認された本文（案1・公開用）」のとおり（変更なし）
+- 返信が来たら返信案を作り、オーナー承認後に返す（自動返信しない）
