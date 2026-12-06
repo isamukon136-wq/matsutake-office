@@ -1,5 +1,7 @@
 ---
-status: approved
+status: published
+published_at: 2026-12-06 18:01 (JST)
+post_id: accounts/105646780332248877412/locations/4083879397257471203/localPosts/4355783166471848182
 approved_at: 2026-12-02 20:26
 date: 2026-12-06
 time: 18:00
