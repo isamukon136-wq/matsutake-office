@@ -1,5 +1,6 @@
 ---
-status: pending
+status: approved
+approved_at: 2026-12-07 (オーナーがクリックで承認)
 date: 2026-12-09
 time: 18:00
 platform: google_business
