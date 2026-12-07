@@ -1,5 +1,8 @@
 ---
-status: approved
+status: published（1枚目のみ）
+published_at: 2026-12-07 18:00
+media_id_story1: 18133461898892823
+story2: 未公開（公開の操作がオーナー側で拒否されたため。再公開するかオーナーに確認中）
 approved_at: 2026-12-02 20:26
 date: 2026-12-07
 time: 18:00（2枚とも同時に公開）
