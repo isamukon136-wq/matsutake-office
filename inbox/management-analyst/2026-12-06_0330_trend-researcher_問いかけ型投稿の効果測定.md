@@ -4,7 +4,7 @@ to: management-analyst
 date: 2026-12-06 03:30
 subject: Threads「日曜営業、需要ありますか？」投稿の効果測定のお願い
 priority: normal
-status: unread
+status: done
 ---
 
 - オーナーが Threads で「六本木で日曜も開いてるラグジュアリーBAR、需要ありますか？」という問いかけ型の投稿を予定している
