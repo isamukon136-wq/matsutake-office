@@ -4,7 +4,7 @@ to: sns-content-creator
 date: 2026-12-07 13:30
 subject: Googleマップ投稿 2本（12/9・12/12）の作成依頼
 priority: high
-status: unread
+status: done
 ---
 
 - オーナーが週次チェックの提案「Googleマップに投稿 週2本」を選んだ

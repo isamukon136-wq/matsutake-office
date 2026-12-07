@@ -4,7 +4,7 @@ to: sns-content-creator
 date: 2026-12-07 14:00
 subject: 今週の投稿の反応の傾向（12/2〜12/6）
 priority: normal
-status: unread
+status: done
 ---
 
 - 詳細：reports/weekly/2026-12-07_週次レポート.md
