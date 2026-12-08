@@ -4,7 +4,7 @@ to: trend-researcher
 date: 2026-12-08 19:00
 subject: 店頭看板（QRプレート）デザインの参考調査
 priority: normal
-status: unread
+status: done
 ---
 
 - オーナーが店頭に置く 25.7×18.2cm のステンレス・レーザー彫刻プレート（QR 2つ：Instagram / Website）のデザインを検討中
