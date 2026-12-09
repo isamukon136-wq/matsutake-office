@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="ja" class="lang-ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BAR まつたけ.｜Roppongi — 六本木のラグジュアリーBAR・個室カラオケ</title>
+<meta name="description" content="六本木駅徒歩3分。緑の壁と青く光る水の壁に囲まれたラグジュアリーBAR。広いフロアと個室カラオケ2室。21:00〜翌5:00、定休日なし。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Shippori+Mincho:wght@400;500&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0a0a0a; --bg2:#121211; --ink:#e9e5dd; --mute:#8f8a80; --line:rgba(233,229,221,.14); --accent:#b9a789;
+  --jp:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;
+  --serif:"Cormorant Garamond",Georgia,serif;
+  --sans:"Jost","Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--jp);font-weight:400;line-height:2.05;letter-spacing:.06em;-webkit-font-smoothing:antialiased}
+.lang-en body{font-family:var(--serif);font-weight:300;font-size:18px;letter-spacing:.02em;line-height:1.8}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+.lang-ja [lang=en], .lang-en [lang=ja]{display:none!important}
+.label{font-family:var(--sans);font-weight:300;font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--mute)}
+.ph{overflow:hidden;background:#151515}
+.ph img{transition:transform 1.6s cubic-bezier(.2,.6,.2,1)}
+.ph:hover img{transform:scale(1.03)}
+
+/* header */
+header{position:fixed;inset:0 0 auto 0;z-index:20;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:22px 32px;transition:background .5s,padding .5s}
+header.scrolled{background:rgba(10,10,10,.92);padding:14px 32px;border-bottom:1px solid var(--line)}
+.wordmark{font-family:var(--serif);font-weight:400;font-size:20px;letter-spacing:.38em;text-transform:uppercase;justify-self:center;padding-left:.38em}
+.hl{display:flex;gap:28px;align-items:center}
+.hr{display:flex;justify-content:flex-end;gap:24px;align-items:center}
+header a.label,header button.label{color:var(--ink);opacity:.8;transition:opacity .3s}
+header a.label:hover,header button.label:hover{opacity:1}
+.langsw{background:none;border:0;cursor:pointer;font:inherit}
+.langsw b{font-weight:400;opacity:.4}.lang-ja .langsw .j,.lang-en .langsw .e{opacity:1}
+.book{border:1px solid rgba(233,229,221,.45);padding:9px 18px}
+@media (max-width:820px){.hl a{display:none}header{padding:18px 16px}header.scrolled{padding:12px 16px}.wordmark{font-size:15px;letter-spacing:.3em}.book{padding:7px 12px}}
+
+/* common */
+section{padding:160px 32px}
+.wrap{max-width:1180px;margin:0 auto}
+.narrow{max-width:640px;margin:0 auto;text-align:center}
+h1,h2,h3{font-weight:400}
+.h-xl{font-size:clamp(30px,4.6vw,56px);line-height:1.5;letter-spacing:.08em}
+.lang-en .h-xl{font-family:var(--serif);font-weight:300;letter-spacing:.01em;line-height:1.2;font-size:clamp(38px,5.6vw,72px)}
+.h-l{font-size:clamp(24px,2.8vw,34px);line-height:1.6;letter-spacing:.08em}
+.lang-en .h-l{font-family:var(--serif);font-weight:300;letter-spacing:.01em;line-height:1.25;font-size:clamp(30px,3.4vw,44px)}
+.body{color:var(--mute);font-size:15px}
+.lang-en .body{font-size:19px}
+.rule{width:1px;height:72px;background:var(--line);margin:0 auto 48px}
+.more{display:inline-block;margin-top:36px;padding-bottom:6px;border-bottom:1px solid rgba(233,229,221,.4);color:var(--ink);transition:border-color .3s}
+.more:hover{border-color:var(--ink)}
+
+/* hero */
+.hero{position:relative;height:100svh;min-height:600px;padding:0}
+.hero .ph{position:absolute;inset:0}
+.hero .ph img{filter:brightness(.55) saturate(.9);transform:scale(1.04);animation:hz 9s ease-out forwards}
+@keyframes hz{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(10,10,10,.55),rgba(10,10,10,0) 30%,rgba(10,10,10,0) 60%,rgba(10,10,10,1))}
+.hero-cap{position:absolute;z-index:2;left:0;right:0;bottom:42px;text-align:center}
+.scroll{display:block;width:1px;height:56px;margin:18px auto 0;background:linear-gradient(var(--ink),transparent);opacity:.6}
+
+/* spaces */
+.space{display:grid;grid-template-columns:7fr 5fr;gap:96px;align-items:center;margin-top:160px}
+.space:first-of-type{margin-top:0}
+.space.rev{grid-template-columns:5fr 7fr}.space.rev .ph{order:2}
+.space .ph{aspect-ratio:4/5}
+.space .txt{max-width:400px}
+.space .label{display:block;margin-bottom:26px}
+.space h3{margin-bottom:22px}
+@media (max-width:820px){.space,.space.rev{grid-template-columns:1fr;gap:36px;margin-top:110px}.space.rev .ph{order:0}}
+
+/* wide image */
+.wide{padding:0}
+.wide .ph{height:78vh;min-height:420px}
+.wide .ph img{filter:brightness(.7)}
+
+/* info */
+.info{display:grid;grid-template-columns:1fr 1fr;gap:96px}
+dl{border-top:1px solid var(--line)}
+dl div{display:grid;grid-template-columns:150px 1fr;gap:20px;padding:22px 0;border-bottom:1px solid var(--line);font-size:15px}
+.lang-en dl div{font-size:18px}
+dt{color:var(--mute)}
+dd strong{font-weight:500}
+.lang-en dd strong{font-weight:400}
+.note{color:var(--mute);font-size:13px;margin-top:22px}
+.lang-en .note{font-size:16px}
+.map{aspect-ratio:16/7;filter:grayscale(1) invert(.9) contrast(.85);opacity:.85}
+.map iframe{width:100%;height:100%;border:0}
+@media (max-width:820px){.map{aspect-ratio:4/3}.info{grid-template-columns:1fr;gap:72px}dl div{grid-template-columns:110px 1fr}}
+
+/* reserve */
+.reserve{background:var(--bg2);text-align:center}
+.btns{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:48px}
+.btn{font-family:var(--sans);font-weight:300;font-size:12px;letter-spacing:.26em;text-transform:uppercase;padding:18px 34px;border:1px solid rgba(233,229,221,.45);transition:background .3s,color .3s}
+.btn:hover{background:var(--ink);color:var(--bg)}
+.btn.fill{background:var(--ink);color:var(--bg)}
+.btn.fill:hover{background:transparent;color:var(--ink)}
+
+footer{padding:90px 32px 60px;text-align:center;border-top:1px solid var(--line)}
+footer img{width:150px;height:auto;margin:0 auto 34px;opacity:.9}
+footer .age{font-size:12px;color:var(--mute);margin-bottom:18px}
+.lang-en footer .age{font-size:15px}
+.fnav{display:flex;gap:28px;justify-content:center;flex-wrap:wrap;margin-bottom:34px}
+
+@media (max-width:820px){section{padding:110px 20px}.hero-cap .label{font-size:9.5px;letter-spacing:.22em}.langsw{font-size:10px}}
+
+/* fade-in */
+@media (prefers-reduced-motion:no-preference){
+  .js .fade{opacity:0;transform:translateY(24px);transition:opacity 1.4s ease,transform 1.4s cubic-bezier(.2,.6,.2,1)}
+  .js .fade.in{opacity:1;transform:none}
+}
+
+:root{--bg:#000;--bg2:#0d0d0d;--accent:#e9e5dd}
+header{mix-blend-mode:difference}header.scrolled{mix-blend-mode:normal}
+.wordmark{opacity:0;transition:opacity .4s}header.scrolled .wordmark{opacity:1}
+.c-hero{padding:110px 0 0;min-height:100svh;display:flex;flex-direction:column}
+.giant{font-family:var(--serif);font-weight:300;font-size:17.2vw;line-height:.82;letter-spacing:-.035em;text-align:center;white-space:nowrap;margin:0 0 3vw;padding:0 1vw}
+.c-strip{flex:1;min-height:300px;margin:0 2vw}
+.c-strip img{filter:brightness(.75)}
+.c-row{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:26px 2vw 30px;gap:20px}
+.c-row .label:last-child{text-align:right}
+.c-row .copy{font-size:clamp(16px,1.5vw,20px);letter-spacing:.2em}
+.c-state{padding:200px 2vw 160px}
+.c-state .big{font-size:clamp(30px,4.4vw,64px);line-height:1.55;letter-spacing:.04em;max-width:22em}
+.lang-en .c-state .big{font-family:var(--serif);font-weight:300;line-height:1.12;letter-spacing:-.01em;font-size:clamp(40px,6vw,92px)}
+.c-state .big em{font-style:normal;color:var(--mute)}
+.c-sp-head{display:flex;justify-content:space-between;align-items:flex-end;padding:0 2vw 40px;border-bottom:1px solid var(--line);margin-bottom:40px}
+.c-sp-head .w{font-family:var(--serif);font-weight:300;font-size:clamp(60px,10vw,160px);line-height:.8;letter-spacing:-.03em}
+.hs{display:flex;gap:2vw;overflow-x:auto;padding:0 2vw 30px;scroll-snap-type:x mandatory;scrollbar-width:thin}
+.card{flex:0 0 clamp(280px,40vw,620px);scroll-snap-align:start}
+.card .ph{aspect-ratio:4/5;margin-bottom:24px}
+.card .n{font-family:var(--serif);font-weight:300;font-size:64px;line-height:1;float:left;margin-right:20px}
+.card h3{font-size:20px;letter-spacing:.1em;margin-bottom:6px}
+.lang-en .card h3{font-family:var(--serif);font-weight:300;font-size:28px}
+.c-kara{display:grid;grid-template-columns:1fr 1fr;min-height:90vh;margin-top:160px}
+.c-kara .ph{height:100%}
+.c-kara .t{display:flex;flex-direction:column;justify-content:space-between;padding:60px 4vw}
+.c-kara .w{font-family:var(--serif);font-weight:300;font-size:clamp(64px,9vw,150px);line-height:.85;letter-spacing:-.03em}
+@media (max-width:820px){.c-row{grid-template-columns:1fr;text-align:center}.c-row .label:last-child{text-align:center}.c-kara{grid-template-columns:1fr}.c-kara .ph{height:60vh}.c-state{padding:120px 20px}}
+
+</style>
+</head>
+<body>
+
+<header id="hd">
+  <div class="hl">
+    <button class="langsw label" id="langBtn" type="button" aria-label="Language"><b class="j">JP</b> / <b class="e">EN</b></button>
+    <a class="label" href="#spaces"><span lang="ja">空間</span><span lang="en">Spaces</span></a>
+    <a class="label" href="#info"><span lang="ja">ご案内</span><span lang="en">Information</span></a>
+  </div>
+  <a class="wordmark" href="#top">Matsutake.</a>
+  <div class="hr"><a class="label book" href="#reserve"><span lang="ja">ご予約</span><span lang="en">Reserve</span></a></div>
+</header>
+
+<main id="top">
+<section class="c-hero" style="padding-left:0;padding-right:0">
+ <h1 class="giant">MATSUTAKE.</h1>
+ <div class="c-strip ph"><img src="img/hero.jpg" alt="ホール"></div>
+ <div class="c-row"><p class="label">Luxury Bar &amp; Private Karaoke</p><p class="copy" lang="ja">六本木の地下で、夜の続きを</p><p class="copy" lang="en">Below Roppongi, the night goes on.</p><p class="label">Roppongi · 21:00 – 5:00</p></div>
+</section>
+<section class="c-state fade"><p class="big" lang="ja">緑の壁と、青く光る水の壁。<em>広いフロアと二つの個室で、</em>食事のあとの二軒目を。</p><p class="big" lang="en">A green wall, a glowing water wall. <em>A spacious floor and two private rooms</em> for the second stop of the night.</p></section>
+<section id="spaces" style="padding:0">
+ <div class="c-sp-head"><span class="w">Spaces</span><span class="label">Scroll →</span></div>
+ <div class="hs"><article class="card"><div class="ph"><img src="img/hall.jpg" alt="緑と水に包まれるホール" loading="lazy"></div><span class="n">01</span><p class="label">Hall</p><h3 lang="ja">緑と水に包まれるホール</h3><h3 lang="en">The Hall</h3><p class="body" lang="ja">一面のグリーンウォールと、青く光る水の壁。大人数でもひとつのテーブルを囲めます。</p><p class="body" lang="en">A full green wall and a glowing water wall. Room for larger groups to stay together.</p></article><article class="card"><div class="ph"><img src="img/room-a.jpg" alt="やわらかな灯りの個室" loading="lazy"></div><span class="n">02</span><p class="label">Private Room</p><h3 lang="ja">やわらかな灯りの個室</h3><h3 lang="en">Room of Soft Light</h3><p class="body" lang="ja">壁を走るライン照明が静かに灯る個室。最大10名様。</p><p class="body" lang="en">Quiet line lighting traces the walls. Up to ten guests.</p></article><article class="card"><div class="ph"><img src="img/room-b.jpg" alt="鏡と水の壁の個室" loading="lazy"></div><span class="n">03</span><p class="label">Private Room</p><h3 lang="ja">鏡と水の壁の個室</h3><h3 lang="en">Room of Mirror & Water</h3><p class="body" lang="ja">鏡張りの壁と青く光る水の壁に囲まれた個室。最大10名様。</p><p class="body" lang="en">Mirrored walls and a glowing water wall. Up to ten guests.</p></article></div>
+</section>
+<section class="c-kara" style="padding:0"><div class="ph"><img src="img/karaoke.jpg" alt="カラオケ" loading="lazy"></div>
+ <div class="t"><span class="w">Kara<br>oke.</span><div><h2 class="h-l" lang="ja">歌いたい夜も、聴いていたい夜も</h2><h2 class="h-l" lang="en">For nights to sing, and nights to listen.</h2><p class="body" lang="ja">ホールでも個室でも、カラオケをお楽しみいただけます。誕生日や記念日、貸切のご相談もお気軽に。</p><p class="body" lang="en">Karaoke on the main floor and in both private rooms. Birthdays, celebrations and private hire are welcome.</p></div></div></section>
+
+  <section id="info" style="border-top:1px solid var(--line)">
+    <div class="wrap info">
+      <div class="fade">
+        <p class="label" style="margin-bottom:36px">Price</p>
+        <dl>
+          <div><dt lang="ja">チャージ</dt><dt lang="en">Cover charge</dt><dd lang="ja">なし</dd><dd lang="en">None</dd></div>
+          <div><dt lang="ja">2時間セット<br>（飲み放題）</dt><dt lang="en">2-hour set<br>(free-flow)</dt><dd lang="ja">男性 <strong>5,000円</strong><br>女性 <strong>3,000円</strong></dd><dd lang="en">Men <strong>¥5,000</strong><br>Women <strong>¥3,000</strong></dd></div>
+          <div><dt lang="ja">個室料</dt><dt lang="en">Private room</dt><dd lang="ja"><strong>10,000円</strong>／1時間</dd><dd lang="en"><strong>¥10,000</strong> per hour</dd></div>
+          <div><dt lang="ja">貸切</dt><dt lang="en">Private hire</dt><dd lang="ja">内容によりご案内いたします</dd><dd lang="en">Please contact us</dd></div>
+          <div><dt lang="ja">サービス料・税</dt><dt lang="en">Service &amp; tax</dt><dd lang="ja">お会計全体に20%</dd><dd lang="en">20% on the total bill</dd></div>
+        </dl>
+        <p class="note" lang="ja">ハイボール、レモンサワー、テキーラ、シャンパン ほか</p>
+        <p class="note" lang="en">Highballs, lemon sours, tequila, champagne and more.</p>
+      </div>
+      <div class="fade">
+        <p class="label" style="margin-bottom:36px">Information</p>
+        <dl>
+          <div><dt lang="ja">住所</dt><dt lang="en">Address</dt><dd lang="ja">東京都港区六本木5-3-2<br>齋藤ビル B1</dd><dd lang="en">Saito Bldg. B1, 5-3-2 Roppongi,<br>Minato-ku, Tokyo</dd></div>
+          <div><dt lang="ja">アクセス</dt><dt lang="en">Access</dt><dd lang="ja">六本木駅 徒歩3分</dd><dd lang="en">3 min from Roppongi Station</dd></div>
+          <div><dt lang="ja">営業時間</dt><dt lang="en">Hours</dt><dd lang="ja">21:00 – 翌5:00<br>定休日なし</dd><dd lang="en">9 p.m. – 5 a.m.<br>Open every day</dd></div>
+          <div><dt lang="ja">席数</dt><dt lang="en">Seats</dt><dd lang="ja">70席（個室2室・各10名様まで）</dd><dd lang="en">70 (2 private rooms, up to 10 each)</dd></div>
+          <div><dt lang="ja">ドレスコード</dt><dt lang="en">Dress code</dt><dd lang="ja">なし</dd><dd lang="en">None</dd></div>
+        </dl>
+        <p class="note" lang="ja">20歳以上の方のみご入店いただけます</p>
+        <p class="note" lang="en">Guests must be 20 or older. Our staff speak Japanese — we will do our best to welcome you.</p>
+      </div>
+    </div>
+    <div class="wrap fade" style="margin-top:96px"><div class="map"><iframe title="Map" loading="lazy" src="https://maps.google.com/maps?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%AF%E5%8C%BA%E5%85%AD%E6%9C%AC%E6%9C%A85-3-2&z=16&output=embed"></iframe></div></div>
+  </section>
+
+  <section id="reserve" class="reserve">
+    <div class="narrow fade">
+      <p class="label" style="margin-bottom:40px">Reservations</p>
+      <h2 class="h-l" lang="ja">ご予約・お問い合わせ</h2>
+      <h2 class="h-l" lang="en">Reserve your evening</h2>
+      <p class="body" style="margin-top:28px" lang="ja">空席の確認、個室・貸切のご相談は<br>Instagram のDM、またはお電話で承ります。</p>
+      <p class="body" style="margin-top:28px" lang="en">For availability, private rooms or private hire, message us on Instagram or call.</p>
+      <div class="btns">
+        <a class="btn fill" href="https://www.instagram.com/mastutake_roppongi/" target="_blank" rel="noopener">Instagram DM</a>
+        <a class="btn" href="tel:0364554913"><span lang="ja">Tel 03-6455-4913</span><span lang="en">Tel +81 3 6455 4913</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <img src="img/logo.png" alt="まつたけ。ロゴ">
+  <nav class="fnav"><a class="label" href="#spaces">Spaces</a><a class="label" href="#info">Information</a><a class="label" href="#reserve">Reservations</a><a class="label" href="https://www.instagram.com/mastutake_roppongi/" target="_blank" rel="noopener">Instagram</a></nav>
+  <p class="age" lang="ja">20歳未満の方の飲酒は法律で禁止されています</p>
+  <p class="age" lang="en">Drinking under the age of 20 is prohibited by law in Japan.</p>
+  <p class="label">© BAR Matsutake. Roppongi</p>
+</footer>
+
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById('langBtn');
+  root.classList.add('js');
+  function set(l){root.classList.remove('lang-ja','lang-en');root.classList.add('lang-'+l);root.lang=l;try{localStorage.setItem('lang',l)}catch(e){}}
+  var saved=null;try{saved=localStorage.getItem('lang')}catch(e){}
+  var q=new URLSearchParams(location.search).get('lang');
+  if(q==='en'||q==='ja')set(q);else if(saved==='en'||saved==='ja')set(saved);
+  btn.addEventListener('click',function(){set(root.classList.contains('lang-ja')?'en':'ja')});
+  var hd=document.getElementById('hd');
+  function sc(){hd.classList.toggle('scrolled',scrollY>40)}addEventListener('scroll',sc,{passive:true});sc();
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+    document.querySelectorAll('.fade').forEach(function(el){io.observe(el)});
+  }else document.querySelectorAll('.fade').forEach(function(el){el.classList.add('in')});
+})();
+</script>
+</body>
+</html>
