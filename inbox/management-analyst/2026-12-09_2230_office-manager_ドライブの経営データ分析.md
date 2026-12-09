@@ -4,7 +4,7 @@ to: management-analyst
 date: 2026-12-09 22:30
 subject: ドライブの経営データ（売上・締め・損益）の分析
 priority: high
-status: unread
+status: done
 ---
 
 - オーナー依頼：Googleドライブのフォルダのデータを分析し、分析後に「できること」も提案する
