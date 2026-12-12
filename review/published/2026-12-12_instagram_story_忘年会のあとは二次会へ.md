@@ -1,5 +1,8 @@
 ---
-status: approved
+status: published
+published_at: 1枚目 2026-12-13 00:50ごろ（media_id 18175377478467491）／2枚目 2026-12-13 07:15ごろ（media_id 18094377530702055。作業の中断で1枚目と約6時間の時間差）
+post_url: ストーリーのためURLなし（24時間で消える）
+video: matsutake-photos/posts/2026-12-12/story-1.mp4, story-2.mp4
 approved_at: 2026-12-13 00:47（オーナーがクリックで承認・今すぐ公開）
 date: 2026-12-12
 time: 承認後すぐ（21:00の開店前が目安。2枚とも同時に公開）
