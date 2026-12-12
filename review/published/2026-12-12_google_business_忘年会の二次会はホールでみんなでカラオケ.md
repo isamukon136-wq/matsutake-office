@@ -1,5 +1,8 @@
 ---
-status: approved
+status: published
+published_at: 2026-12-12 18:00 JST（予約どおり公開）
+post_id: accounts/105646780332248877412/locations/4083879397257471203/localPosts/3464301798701401668
+post_url: Googleマップの「まつたけ.」の投稿欄（APIはURLを返さないため post_id で記録）
 approved_at: 2026-12-07 (オーナーがクリックで承認)
 date: 2026-12-12
 time: 18:00
