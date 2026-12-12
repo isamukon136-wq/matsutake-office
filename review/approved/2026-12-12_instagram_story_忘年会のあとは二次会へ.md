@@ -1,5 +1,6 @@
 ---
-status: pending
+status: approved
+approved_at: 2026-12-13 00:47（オーナーがクリックで承認・今すぐ公開）
 date: 2026-12-12
 time: 承認後すぐ（21:00の開店前が目安。2枚とも同時に公開）
 platform: instagram_story
