@@ -1,5 +1,8 @@
 ---
-status: approved
+status: published
+published_at: 2026-12-13 21:01（2枚続けて公開。1枚目 media_id 18202860658345576／2枚目 17980369824168039）
+post_url: ストーリーのためURLなし（24時間で消える）
+video: matsutake-photos/posts/2026-12-13/story-1.mp4, story-2.mp4
 approved_at: 2026-12-13（オーナーがクリックで承認・今すぐ公開）
 revision: 2（オーナーの言葉「日曜日もまつたけは営業しちゃってます」に差し替え）
 date: 2026-12-13
