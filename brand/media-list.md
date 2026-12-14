@@ -37,6 +37,9 @@
 | room-b/room-b-video-4b.mp4 | 動画（縦 1080×1920、約4.5秒） | 木の扉 → 青く光る水の壁と白いベンチ（水の壁がよく映っている） | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/room-b/room-b-video-4b.mp4 |
 | room-b/room-b-video-5.mp4 | 動画（縦、約5秒） | 鏡張りの壁とライン照明、ソファ、モニター | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/room-b/room-b-video-5.mp4 |
 | room-b/room-b-video-6.mp4 | 動画（縦、約2秒） | 鏡越しに赤い木目の飾り棚とソファ | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/room-b/room-b-video-6.mp4 |
+| room-b/room-b-photo-2.jpg | 写真（縦 1717×2576） | 個室Bの扉の「VIP ROOM」プレート（黒地に金、木目の扉）。少しピントが甘い。ストーリーや投稿の導入カット向け。※お客様向けに「VIP ROOM」と呼ぶかは【要確認】 | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/room-b/room-b-photo-2.jpg |
+| room-b/room-b-photo-3.jpg | 写真（横 1620×1080） | 個室Bの室内。赤い石の飾り棚（光る9マス）、L字ソファとクッション、モニター、カーテン。※飾り棚に「ボトル棚」とは書かない | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/room-b/room-b-photo-3.jpg |
+| room-b/room-b-photo-4.jpg | 写真（横 1620×1080） | 個室Bの室内。L字ソファとテーブル、右に鏡タイルの壁、左に赤い石の飾り棚、上にスピーカー。落ち着いた少人数向け | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/room-b/room-b-photo-4.jpg |
 
 ※ 3a/3b、4a/4b は元の動画の途中で鏡に撮影者が映っていたため、その部分を切り取って前後に分けたもの
 
