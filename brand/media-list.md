@@ -55,6 +55,8 @@
 | hall/hall-video-08.mp4 | 動画（縦、約3.5秒） | グリーンウォールのアップ（青いモニターの映り込み） | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/hall/hall-video-08.mp4 |
 | hall/hall-video-09.mp4 | 動画（縦、約2秒） | マイク4本とカラオケ端末、背景にグリーンウォール | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/hall/hall-video-09.mp4 |
 | hall/hall-video-11.mp4 | 動画（縦、約4.5秒） | グリーンウォール前のソファと椅子の並ぶテーブル席 | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/hall/hall-video-11.mp4 |
+| hall/hall-photo-4.jpg | 写真（横 1620×1080） | ホールの角のソファ席。光るグリーンウォールと鏡の壁、上にモニター。手前にテーブルと椅子3脚。落ち着いた雰囲気、少人数・2軒目向け | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/hall/hall-photo-4.jpg |
+| hall/hall-photo-5.jpg | 写真（横 1620×1080） | ホール全体。青い照明、長いソファと椅子が並ぶテーブル席、右にグリーンウォール、奥に鏡の壁。広さが伝わる。団体・忘年会・貸切向け。※左奥の椅子に上着が1枚 | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/hall/hall-photo-5.jpg |
 
 ## 入口の扉
 | ファイル | 種類 | 内容 | 投稿用URL |
