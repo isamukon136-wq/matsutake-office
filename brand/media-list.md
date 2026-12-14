@@ -67,3 +67,15 @@
 | entrance/entrance-video-1.mp4 | 動画（縦 1080×1920、約5秒） | 入口の看板「BAR まつたけ.」（金色のプレート）のアップ → 木目の扉へ横に流れる。リールの最初か最後のカットに向いている | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/entrance/entrance-video-1.mp4 |
 | entrance/entrance-photo-1.jpg | 写真（横 1620×1080） | 入口の正面。スポットライトに照らされた木目の扉、左の黒い壁に金色の「BAR まつたけ.」プレート。外観・アクセス案内、Googleマップの「外観」に向いている | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/entrance/entrance-photo-1.jpg |
 | entrance/entrance-photo-2.jpg | 写真（横 1620×1080） | 金色のプレート「BAR まつたけ.」のアップ（黒い木目の壁）。店名の紹介、投稿の1枚目やストーリーの背景に向いている | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/entrance/entrance-photo-2.jpg |
+
+## ドリンク（drink/）
+注意：ボトルの価格は載せない（「店内でご案内」）。銘柄が今もメニューにあるか、「まつたけ.」ラベルのボトルが何かは【要確認】。たくさん飲むことをあおる書き方はしない。
+
+| ファイル | 種類 | 内容・向いている使い方 | URL |
+|---|---|---|---|
+| drink/drink-photo-1.jpg | 写真（横 1620×1080） | 山崎のボトルとハイボール（ホール、グリーンウォールの前）。ハイボールの紹介向け | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/drink/drink-photo-1.jpg |
+| drink/drink-photo-2.jpg | 写真（縦 1717×2576） | テキーラ「1800 アネホ」の光るディスプレイ（ホールのソファ席）。テキーラの紹介向け | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/drink/drink-photo-2.jpg |
+| drink/drink-photo-3.jpg | 写真（横 1620×1080） | シャンパンクーラーに SALON と「まつたけ.」ラベルのボトル、横にフルートグラス6脚（グリーンウォールの前、暗め） | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/drink/drink-photo-3.jpg |
+| drink/drink-photo-4.jpg | 写真（横 2576×1717） | SALON と「まつたけ.」ラベル（キノコの絵）のボトルのアップ。お店らしさが出る1枚 | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/drink/drink-photo-4.jpg |
+| drink/drink-photo-5.jpg | 写真（縦 1717×2576） | 個室のテーブルにフルートグラス6脚。背景にクッションと赤い石の飾り棚 | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/drink/drink-photo-5.jpg |
+| drink/drink-photo-6.jpg | 写真（縦 1717×2576） | 5と同じ構図で少し引き。ストーリー・リールの背景向け | https://raw.githubusercontent.com/isamukon136-wq/matsutake-photos/main/drink/drink-photo-6.jpg |
