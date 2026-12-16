@@ -8,7 +8,7 @@
 - 特徴：広いフロア、ゆったり過ごせる個室カラオケ、2軒目・アフター・貸切に対応
 - Instagram：@mastutake_roppongi
 - Googleビジネスプロフィール：まつたけ.
-- ホームページ：https://matsutake-roppongi.com/（独自ドメイン・お名前.comで2026-12-02購入、自動更新の確認を。GitHub Pages：isamukon136-wq/isamukon136-wq.github.io、原本は website/）
+- ホームページ：https://matsutake-roppongi.com/（独自ドメイン・お名前.comで2026-12-02購入、自動更新の確認を。登録者メール認証は2026-12-16に完了（未認証で12/16未明に一時停止→復旧）。GitHub Pages：isamukon136-wq/isamukon136-wq.github.io、原本は website/）
 - 予約方法：Instagram DM、電話 03-6455-4913（予約サイトはなし）
 - 住所：東京都港区六本木5-3-2 齋藤ビル B1
 - 最寄り駅：六本木駅 徒歩3分
